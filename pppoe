@@ -1,0 +1,5 @@
+sudo dnf install NetworkManager-adsl NetworkManager-ppp ppp -y
+
+sudo systemctl restart NetworkManager
+
+sudo nmcli connection modify "ens18" ipv4.route-metric 200
